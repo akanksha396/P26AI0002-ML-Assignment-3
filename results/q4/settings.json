@@ -1,0 +1,31 @@
+{
+  "seed": 260002,
+  "subset_size": 3000,
+  "representation": "Q1 clean CNN, 160-unit hidden layer",
+  "C": [
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10
+  ],
+  "kernels": [
+    "linear",
+    "rbf",
+    "poly"
+  ],
+  "degree": 2,
+  "coef0": 1,
+  "gamma": "scale",
+  "scaling": "StandardScaler fitted only on the fixed training subset",
+  "clusters": [
+    10,
+    20,
+    30
+  ],
+  "cluster_selection": "highest validation silhouette",
+  "silhouette_sample": 1000,
+  "kmeans_n_init": 3,
+  "kmeans_batch_size": 512,
+  "kmeans_max_iter": 100
+}

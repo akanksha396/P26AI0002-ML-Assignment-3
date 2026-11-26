@@ -1,0 +1,7 @@
+{
+  "clusters": 10,
+  "val_silhouette": 0.06571535021066666,
+  "test_ARI": 0.3017052461057223,
+  "test_NMI": 0.4546797921270358,
+  "mapped_test_acc": 53.39
+}

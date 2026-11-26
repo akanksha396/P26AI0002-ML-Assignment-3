@@ -1,0 +1,9 @@
+data/
+reproduced/
+figures_rebuilt/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.zip
+.DS_Store
+Thumbs.db

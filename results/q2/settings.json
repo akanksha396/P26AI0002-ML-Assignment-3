@@ -1,0 +1,19 @@
+{
+  "seed": 260002,
+  "epochs": 30,
+  "batch_size": 128,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "normalization": "mean=0.5, std=0.5 for each channel",
+  "augmentation": null,
+  "checkpoint": "best validation accuracy, earliest tie",
+  "block_size": 8,
+  "block_seed": 260003,
+  "confidence_threshold": 0.9,
+  "reused_from_q1": [
+    "mlp",
+    "cnn",
+    "cnn_shuffled"
+  ]
+}

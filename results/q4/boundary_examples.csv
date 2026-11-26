@@ -1,0 +1,13 @@
+class_a,class_b,source,original_index,true_label,predicted_label,pairwise_score
+cat,dog,support,14091,3,,-0.01199411701548142
+cat,dog,support,25311,5,,-0.009126709028177804
+cat,dog,test,9369,5,4.0,-0.001686808279533658
+cat,dog,test,4614,3,4.0,0.005379300501533235
+bird,deer,support,10750,2,,0.006379557145650666
+bird,deer,support,37530,4,,0.02835801101801995
+bird,deer,test,2519,4,5.0,-0.00028234376253566396
+bird,deer,test,1628,4,7.0,0.0011074955056033509
+automobile,truck,support,19628,1,,0.04970317536876745
+automobile,truck,support,3600,9,,-0.018922259279292197
+automobile,truck,test,2390,1,4.0,0.0011583319317692298
+automobile,truck,test,1829,1,9.0,-0.0017692902317973935

@@ -1,0 +1,16 @@
+{
+  "seed": 260002,
+  "examples": 4000,
+  "incorrect_labels": 1200,
+  "hidden_sizes": [
+    512,
+    256
+  ],
+  "epochs": 200,
+  "batch_size": 128,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "weight_decay": 0,
+  "normalization": "mean=0.5, std=0.5 for each channel",
+  "parameters": 1707274
+}

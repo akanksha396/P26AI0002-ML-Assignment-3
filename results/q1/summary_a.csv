@@ -1,0 +1,4 @@
+model,parameters,best_epoch,val_acc
+mlp,411146,10,52.88
+cnn,422698,9,76.62
+cnn_shuffled,422698,9,50.8

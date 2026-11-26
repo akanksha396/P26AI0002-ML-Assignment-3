@@ -1,0 +1,6 @@
+{
+  "kernel": "linear",
+  "C": 0.01,
+  "val_acc": 76.64,
+  "test_acc": 75.89
+}
